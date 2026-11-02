@@ -1,6 +1,6 @@
 {
   "_comment": "kokopazu.com 단일 원본. 날짜·가격·링크·언어·이메일은 여기서만 수정한다. 빌드(src/build.py)가 모든 페이지에 주입한다.",
-  "_updated": "2026-10-28",
+  "_updated": "2026-11-02",
 
   "game": {
     "title": "Save Princess Torosso",
@@ -116,7 +116,7 @@
   "utm": {
     "source": "website",
     "medium": "referral",
-    "campaign": "november_launch",
+    "campaign": "prelaunch_2026",
     "note": "Steam 링크마다 utm_content 로 위치(header_wishlist, hero_wishlist, hero_demo, demo_section, footer_steam 등)를 붙인다. 프레스킷은 source=presskit, medium=press."
   },
 
